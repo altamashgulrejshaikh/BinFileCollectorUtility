@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <RootNamespace>BinFileCollectorPro</RootNamespace>
+    <AssemblyName>BinFileCollectorPro</AssemblyName>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <PublishSingleFile>true</PublishSingleFile>
+    <SelfContained>true</SelfContained>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <PublishReadyToRun>true</PublishReadyToRun>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+  </PropertyGroup>
+
+  <!-- Auto-copy the single-file self-contained EXE directly to Downloads folder after publish -->
+  <Target Name="CopyToDownloads" AfterTargets="Publish">
+    <Copy SourceFiles="$(PublishDir)BinFileCollectorPro.exe" DestinationFolder="C:\Users\Altamash\Downloads" OverwriteReadOnlyFiles="true" SkipUnchangedFiles="false" />
+  </Target>
+
+</Project>

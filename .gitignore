@@ -1,0 +1,21 @@
+## Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Build Outputs
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+publish/
+
+## OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+## Test Environment
+test_env/
