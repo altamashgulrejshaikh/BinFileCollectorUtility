@@ -203,6 +203,12 @@ namespace BinFileCollectorPro.Services
                                             continue;
                                         }
 
+                                        if (fileName.Contains("Extra_1", StringComparison.OrdinalIgnoreCase))
+                                        {
+                                            OnLogMessage?.Invoke($"Skipped Extra_1 binary: {fileName}", LogLevel.Warning);
+                                            continue;
+                                        }
+
                                         selectedFiles.Add(file);
                                     }
                                 }
